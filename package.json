@@ -1,0 +1,24 @@
+{
+  "name": "laughtermaster-api-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:auth": "playwright test --grep @auth",
+    "test:local": "BASE_URL=http://localhost:3000 playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "API test automation for the LaughterMaster API using Playwright + TypeScript",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.20.7",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2",
+    "zod": "^3.25.76"
+  },
+  "private": true
+}
